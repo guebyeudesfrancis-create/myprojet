@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags -->
+  <title>LivrExpress | Livraison Rapide et Sécurisée en Côte d'Ivoire</title>
+  <meta name="description"
+    content="LivrExpress est le service de livraison ultra-rapide numéro 1 en Côte d'Ivoire. Livrez vos colis à Abidjan et à l'intérieur du pays en un temps record et en toute sécurité.">
+  <meta name="keywords"
+    content="livraison rapide, coursier abidjan, livraison cote d'ivoire, livrexpress, livraison express, colis cote d'ivoire">
+  <meta name="author" content="LivrExpress">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.livrexpress.ci/">
+  <meta property="og:title" content="LivrExpress | Livraison Rapide et Sécurisée en Côte d'Ivoire">
+  <meta property="og:description"
+    content="LivrExpress est le service de livraison ultra-rapide numéro 1 en Côte d'Ivoire. Livrez vos colis en toute sérénité.">
+  <meta property="og:image" content="hero-delivery.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://www.livrexpress.ci/">
+  <meta property="twitter:title" content="LivrExpress | Livraison Rapide et Sécurisée en Côte d'Ivoire">
+  <meta property="twitter:description"
+    content="LivrExpress est le service de livraison ultra-rapide numéro 1 en Côte d'Ivoire. Livrez vos colis en toute sérénité.">
+  <meta property="twitter:image" content="hero-delivery.png">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="main-header">
+    <div class="container">
+      <a href="#" class="logo" id="logo-link">
+        <i data-lucide="zap"></i>LivrExpress<span class="logo-dot">.</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-navigation">
+        <a href="#accueil" class="nav-link active" id="link-home">Accueil</a>
+        <a href="#comment-ca-marche" class="nav-link" id="link-how">Comment ça marche</a>
+        <a href="#tarifs" class="nav-link" id="link-pricing">Tarifs</a>
+        <a href="#temoignages" class="nav-link" id="link-testimonials">Témoignages</a>
+        <div class="nav-cta">
+          <button class="btn btn-primary trigger-cta" id="nav-cta-btn">Commander</button>
+        </div>
+      </nav>
+
+      <button class="burger-menu" id="mobile-menu-toggle" aria-label="Ouvrir le menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="accueil">
+      <div class="hero-shapes">
+        <div class="hero-shape shape-1"></div>
+        <div class="hero-shape shape-2"></div>
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span></span>Service de livraison N°1 en Côte d'Ivoire
+          </div>
+          <h1 class="hero-title">
+            Vos colis livrés en <span>un temps record</span> partout à Abidjan
+          </h1>
+          <p class="hero-subtitle">
+            LivrExpress connecte vos commerces et vos proches grâce à un réseau de coursiers professionnels
+            ultra-rapides. Fiabilité, sécurité et tarifs transparents.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary trigger-cta" id="hero-primary-cta">
+              <i data-lucide="shopping-cart"></i> Commander une livraison
+            </button>
+            <a href="#comment-ca-marche" class="btn btn-secondary" id="hero-secondary-cta">
+              Voir comment ça marche
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item" id="stat-time">
+              <h3>-45m</h3>
+              <p>Temps moyen de livraison</p>
+            </div>
+            <div class="stat-item" id="stat-deliveries">
+              <h3>50k+</h3>
+              <p>Colis livrés avec succès</p>
+            </div>
+            <div class="stat-item" id="stat-satisfaction">
+              <h3>99.4%</h3>
+              <p>Clients satisfaits</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image-container">
+          <div class="hero-image-wrapper">
+            <img src="hero-delivery.png" alt="Coursier LivrExpress sur sa moto à Abidjan" id="hero-img">
+          </div>
+          <!-- Floating cards to enhance UI depth -->
+          <div class="hero-image-floating-card floating-card-1">
+            <div class="icon-box-small">
+              <i data-lucide="clock"></i>
+            </div>
+            <div class="floating-card-text">
+              <h4>Livraison Rapide</h4>
+              <p>Moins de 2h garanties</p>
+            </div>
+          </div>
+          <div class="hero-image-floating-card floating-card-2">
+            <div class="icon-box-small accent">
+              <i data-lucide="shield-check"></i>
+            </div>
+            <div class="floating-card-text">
+              <h4>Colis Sécurisé</h4>
+              <p>Assurance à 100% incluse</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION COMMENT CA MARCHE -->
+    <section class="how-it-works section-padding" id="comment-ca-marche">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Simplicité</span>
+          <h2 class="section-title">Comment ça marche ?</h2>
+          <p class="section-desc">Envoyez et recevez vos colis en seulement 3 étapes simples et rapides, sans tracas
+            logistique.</p>
+        </div>
+
+        <div class="steps-grid">
+          <!-- Step 1 -->
+          <div class="step-card" id="step-1">
+            <div class="step-number">01</div>
+            <div class="step-icon-box">
+              <i data-lucide="smartphone"></i>
+            </div>
+            <h3>Faites votre demande</h3>
+            <p>Renseignez les adresses de départ et d'arrivée ainsi que le type de colis directement via notre
+              plateforme ou par téléphone.</p>
+          </div>
+          <!-- Step 2 -->
+          <div class="step-card" id="step-2">
+            <div class="step-number">02</div>
+            <div class="step-icon-box">
+              <i data-lucide="truck"></i>
+            </div>
+            <h3>Prise en charge rapide</h3>
+            <p>Notre coursier le plus proche récupère votre colis dans les 15 minutes suivant votre validation de
+              commande.</p>
+          </div>
+          <!-- Step 3 -->
+          <div class="step-card" id="step-3">
+            <div class="step-number">03</div>
+            <div class="step-icon-box">
+              <i data-lucide="package-check"></i>
+            </div>
+            <h3>Livraison & Suivi</h3>
+            <p>Suivez le trajet de votre coursier en temps réel et recevez une notification SMS instantanée dès que le
+              colis est livré.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION TARIFS -->
+    <section class="pricing section-padding" id="tarifs">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Tarifs transparents</span>
+          <h2 class="section-title">Nos formules de livraison</h2>
+          <p class="section-desc">Aucun frais caché. Choisissez la formule qui convient le mieux à l'urgence de votre
+            envoi.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Offer 1 -->
+          <div class="pricing-card" id="pricing-standard">
+            <h3>Standard</h3>
+            <p class="pricing-desc">Idéal pour les livraisons non urgentes planifiées le jour même.</p>
+            <div class="pricing-price">
+              <span class="price-amount">1 500</span>
+              <span class="price-currency">FCFA</span>
+              <span class="price-period">/ course</span>
+            </div>
+            <ul class="pricing-features">
+              <li><i data-lucide="check"></i> Livraison dans la journée</li>
+              <li><i data-lucide="check"></i> Couverture Abidjan Sud/Nord</li>
+              <li><i data-lucide="check"></i> Poids max 5 kg</li>
+              <li class="unavailable"><i data-lucide="x"></i> Support client dédié 24/7</li>
+              <li class="unavailable"><i data-lucide="x"></i> Suivi GPS temps réel</li>
+            </ul>
+            <button class="btn btn-secondary trigger-cta" id="cta-standard">Choisir l'offre</button>
+          </div>
+
+          <!-- Offer 2 (Recommended) -->
+          <div class="pricing-card popular" id="pricing-express">
+            <span class="popular-badge">Recommandé</span>
+            <h3>Express</h3>
+            <p class="pricing-desc">Pour vos besoins urgents de livraison à Abidjan en un temps record.</p>
+            <div class="pricing-price">
+              <span class="price-amount">3 000</span>
+              <span class="price-currency">FCFA</span>
+              <span class="price-period">/ course</span>
+            </div>
+            <ul class="pricing-features">
+              <li><i data-lucide="check"></i> Livraison en moins de 2 heures</li>
+              <li><i data-lucide="check"></i> Couverture Grand Abidjan</li>
+              <li><i data-lucide="check"></i> Poids max 10 kg</li>
+              <li><i data-lucide="check"></i> Support client dédié 24/7</li>
+              <li><i data-lucide="check"></i> Suivi GPS temps réel</li>
+            </ul>
+            <button class="btn btn-primary trigger-cta" id="cta-express">Choisir l'offre</button>
+          </div>
+
+          <!-- Offer 3 -->
+          <div class="pricing-card" id="pricing-interurban">
+            <h3>Interurbain</h3>
+            <p class="pricing-desc">Pour expédier vos colis vers l'intérieur du pays de manière sûre.</p>
+            <div class="pricing-price">
+              <span class="price-amount">5 000</span>
+              <span class="price-currency">FCFA</span>
+              <span class="price-period">/ course</span>
+            </div>
+            <ul class="pricing-features">
+              <li><i data-lucide="check"></i> Livraison sous 24h garanties</li>
+              <li><i data-lucide="check"></i> Villes connectées (Yamoussoukro, Bouaké, San Pedro...)</li>
+              <li><i data-lucide="check"></i> Poids max 20 kg</li>
+              <li><i data-lucide="check"></i> Support client dédié 24/7</li>
+              <li><i data-lucide="check"></i> Assurance perte incluse</li>
+            </ul>
+            <button class="btn btn-secondary trigger-cta" id="cta-interurban">Choisir l'offre</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION TEMOIGNAGES -->
+    <section class="testimonials section-padding" id="temoignages">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Témoignages</span>
+          <h2 class="section-title">Ce que disent nos clients</h2>
+          <p class="section-desc">Des milliers de commerçants et particuliers font confiance à LivrExpress pour leurs
+            courses quotidiennes.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card" id="testimonial-1">
+            <div>
+              <div class="stars">
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+              </div>
+              <p class="testimonial-content">
+                "Depuis que j'utilise LivrExpress pour ma boutique en ligne de vêtements, mes ventes ont doublé ! Les
+                livreurs sont très polis, professionnels et surtout extrêmement rapides. Mes clientes à Cocody sont
+                ravies."
+              </p>
+            </div>
+            <div class="testimonial-user">
+              <div class="user-avatar">
+                <!-- Fallback premium stylized initial circle -->
+                <div
+                  style="background-color: var(--primary-light); color: white; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 1.1rem;">
+                  KK</div>
+              </div>
+              <div class="user-info">
+                <h4>Kadiatou Koné</h4>
+                <p>E-commerçante, Abidjan Cocody</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card" id="testimonial-2">
+            <div>
+              <div class="stars">
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+              </div>
+              <p class="testimonial-content">
+                "J'ai fait livrer des documents professionnels très importants en urgence au Plateau. Le coursier est
+                arrivé en moins de 15 minutes pour le retrait et le pli est arrivé à destination 30 minutes après.
+                Service impeccable !"
+              </p>
+            </div>
+            <div class="testimonial-user">
+              <div class="user-avatar">
+                <div
+                  style="background-color: var(--accent); color: var(--primary-deep); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 1.1rem;">
+                  JD</div>
+              </div>
+              <div class="user-info">
+                <h4>Jean-Pierre Djiba</h4>
+                <p>Consultant, Abidjan Marcory</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card" id="testimonial-3">
+            <div>
+              <div class="stars">
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+                <i data-lucide="star"></i>
+              </div>
+              <p class="testimonial-content">
+                "Ce qui me plaît chez LivrExpress, c'est la transparence des tarifs et le sérieux des coursiers. Aucune
+                mauvaise surprise sur les prix et le service client est toujours disponible pour nous assister en cas de
+                besoin."
+              </p>
+            </div>
+            <div class="testimonial-user">
+              <div class="user-avatar">
+                <div
+                  style="background-color: var(--primary-deep); color: white; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 1.1rem;">
+                  MS</div>
+              </div>
+              <div class="user-info">
+                <h4>Mariam Sylla</h4>
+                <p>Particulier, Abidjan Yopougon</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: About & Socials -->
+        <div class="footer-info" id="footer-col-about">
+          <a href="#" class="logo">
+            <i data-lucide="zap"></i>LivrExpress<span class="logo-dot">.</span>
+          </a>
+          <p class="footer-desc">
+            Le partenaire logistique de confiance en Côte d'Ivoire. Nous livrons vos colis rapidement et en toute
+            sécurité.
+          </p>
+          <div class="social-links">
+            <a href="https://facebook.com" class="social-link" aria-label="Facebook" target="_blank" rel="noopener"><i
+                data-lucide="facebook"></i></a>
+            <a href="https://instagram.com" class="social-link" aria-label="Instagram" target="_blank" rel="noopener"><i
+                data-lucide="instagram"></i></a>
+            <a href="https://wa.me/2250700000000" class="social-link" aria-label="WhatsApp" target="_blank"
+              rel="noopener"><i data-lucide="message-square"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick links -->
+        <div class="footer-links-container" id="footer-col-links">
+          <h3 class="footer-title">Liens rapides</h3>
+          <ul class="footer-links">
+            <li><a href="#accueil" id="f-link-home">Accueil</a></li>
+            <li><a href="#comment-ca-marche" id="f-link-how">Comment ça marche</a></li>
+            <li><a href="#tarifs" id="f-link-pricing">Tarifs</a></li>
+            <li><a href="#temoignages" id="f-link-testimonials">Témoignages</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Services -->
+        <div class="footer-services-container" id="footer-col-services">
+          <h3 class="footer-title">Nos services</h3>
+          <ul class="footer-links">
+            <li><a href="#tarifs" id="f-service-std">Livraison Standard</a></li>
+            <li><a href="#tarifs" id="f-service-exp">Livraison Express</a></li>
+            <li><a href="#tarifs" id="f-service-int">Livraison Interurbaine</a></li>
+            <li><a href="#" class="trigger-cta" id="f-service-custom">Demande sur mesure</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact info -->
+        <div class="footer-contact-container" id="footer-col-contact">
+          <h3 class="footer-title">Nous contacter</h3>
+          <ul class="footer-contact">
+            <li>
+              <i data-lucide="map-pin"></i>
+              <span>Abidjan Cocody, Boulevard Hassan II, Côte d'Ivoire</span>
+            </li>
+            <li>
+              <i data-lucide="phone"></i>
+              <a href="tel:+2250700000000" id="contact-phone">+225 07 00 00 00 00</a>
+            </li>
+            <li>
+              <i data-lucide="mail"></i>
+              <a href="mailto:contact@livrexpress.ci" id="contact-email">contact@livrexpress.ci</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 LivrExpress. Tous droits réservés.</p>
+        <div class="footer-bottom-links">
+          <a href="#" id="f-privacy">Confidentialité</a>
+          <a href="#" id="f-terms">Conditions Générales</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- INTERACTIVE MODAL FOR ORDER/ESTIMATOR -->
+  <div class="modal" id="cta-modal">
+    <div class="modal-container">
+      <button class="modal-close" id="modal-close-btn" aria-label="Fermer la fenêtre">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-header">
+        <h3>Simuler ou Commander</h3>
+        <p>Estimez le coût de votre course en temps réel et validez votre livraison.</p>
+      </div>
+
+      <!-- Interactive Calculator Form -->
+      <form id="order-simulator-form" onsubmit="return false;">
+        <div class="form-group">
+          <label for="client-name">Nom complet</label>
+          <input type="text" id="client-name" class="form-control" placeholder="Ex: Koffi Kouassi" required>
+        </div>
+
+        <div class="form-group">
+          <label for="client-phone">Numéro de téléphone</label>
+          <input type="tel" id="client-phone" class="form-control" placeholder="Ex: 07 00 00 00 00" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="pickup-city">Lieu de ramassage</label>
+            <select id="pickup-city" class="form-control">
+              <option value="Cocody">Cocody</option>
+              <option value="Marcory">Marcory</option>
+              <option value="Yopougon">Yopougon</option>
+              <option value="Plateau">Plateau</option>
+              <option value="Koumassi">Koumassi</option>
+              <option value="Autre">Autre (Intérieur)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="delivery-city">Lieu de livraison</label>
+            <select id="delivery-city" class="form-control">
+              <option value="Cocody">Cocody</option>
+              <option value="Marcory">Marcory</option>
+              <option value="Yopougon">Yopougon</option>
+              <option value="Plateau">Plateau</option>
+              <option value="Koumassi">Koumassi</option>
+              <option value="Autre">Autre (Intérieur)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="delivery-type">Type de livraison</label>
+          <select id="delivery-type" class="form-control">
+            <option value="standard">Standard (Le jour même - 1500 FCFA)</option>
+            <option value="express" selected>Express (En moins de 2h - 3000 FCFA)</option>
+            <option value="interurban">Interurbain (24h - 5000 FCFA)</option>
+          </select>
+        </div>
+
+        <!-- Live quote displaying area -->
+        <div
+          style="background-color: var(--bg-offset); padding: 16px; border-radius: var(--border-radius-sm); margin-bottom: 20px; border: 1px dashed var(--primary-light);">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-weight: 600; font-size: 0.9rem; color: var(--text-muted);">Tarif estimé :</span>
+            <span id="calculated-price" style="font-size: 1.5rem; font-weight: 800; color: var(--primary);">3 000
+              FCFA</span>
+          </div>
+          <p id="calculation-detail" style="font-size: 0.75rem; color: var(--text-muted); margin-top: 4px;">Livraison
+            rapide en moins de 2h à Abidjan.</p>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-submit" id="submit-order-btn">
+          <i data-lucide="send"></i> Valider ma livraison
+        </button>
+      </form>
+
+      <!-- Success View (hidden by default) -->
+      <div id="success-view" style="display: none; text-align: center; padding: 20px 0;">
+        <div
+          style="width: 72px; height: 72px; border-radius: 50%; background-color: rgba(6, 182, 212, 0.1); color: var(--accent); display: inline-flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+          <i data-lucide="check-circle-2" style="width: 40px; height: 40px;"></i>
+        </div>
+        <h3 style="font-size: 1.5rem; margin-bottom: 12px;">Demande reçue !</h3>
+        <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 24px;">
+          Merci <strong id="success-client-name">Koffi</strong>. Un coursier LivrExpress vous contactera au <strong
+            id="success-client-phone">0700000000</strong> dans quelques instants pour confirmer le retrait.
+        </p>
+        <button class="btn btn-primary" id="success-close-btn" style="width: 100%;">Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Javascript -->
+  <script src="script.js"></script>
+</body>
+
+</html>
